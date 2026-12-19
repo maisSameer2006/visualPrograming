@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <NonVisualComponents>
+    <Component class="javax.swing.ButtonGroup" name="buttonGroup1">
+    </Component>
+    <Component class="javax.swing.ButtonGroup" name="buttonGroup2">
+    </Component>
+  </NonVisualComponents>
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="title" type="java.lang.String" value="Admin"/>
+    <Property name="resizable" type="boolean" value="false"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="true"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel3" alignment="0" max="32767" attributes="0"/>
+          <Component id="jPanel2" alignment="0" max="32767" attributes="0"/>
+          <Component id="jPanel1" alignment="0" max="32767" attributes="0"/>
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="67" max="-2" attributes="0"/>
+              <Component id="btnSave" min="-2" pref="160" max="-2" attributes="0"/>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Component id="btnClear" min="-2" pref="160" max="-2" attributes="0"/>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Component id="btnBacktohome" min="-2" pref="160" max="-2" attributes="0"/>
+              <EmptySpace max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jPanel1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jPanel2" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jPanel3" min="-2" pref="113" max="-2" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="btnClear" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="btnSave" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="btnBacktohome" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace pref="35" max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="jPanel1">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="User Management &amp; Roles"/>
+          </Border>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                      <Group type="102" alignment="0" attributes="0">
+                          <Component id="lblUserSearch" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace max="-2" attributes="0"/>
+                          <Component id="txtUserSearch" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Component id="lblUserFullName" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                          <Component id="txtUserFullName" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Component id="lblUserName" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace max="32767" attributes="0"/>
+                          <Component id="txtUserName" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <EmptySpace min="-2" pref="28" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                      <Group type="102" attributes="0">
+                          <Component id="lblSpecialty" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace type="separate" max="-2" attributes="0"/>
+                          <Component id="txtSpecialty" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <Group type="102" attributes="0">
+                          <Component id="lblAcount" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace max="32767" attributes="0"/>
+                          <Component id="txtAcount" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <EmptySpace type="separate" max="-2" attributes="0"/>
+                  <Component id="lblRoleType" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Component id="btnDoctor" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Component id="btnREc" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="lblUserSearch" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtUserSearch" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblSpecialty" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtSpecialty" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblRoleType" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="btnDoctor" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="btnREc" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="lblUserFullName" min="-2" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="txtUserFullName" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblAcount" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="txtAcount" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="lblUserName" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtUserName" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblUserSearch">
+          <Properties>
+            <Property name="text" type="java.lang.String" value=" User Search / ID"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtUserSearch">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblUserFullName">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="User Full Name"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtUserFullName">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblUserName">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Username"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtUserName">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblSpecialty">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Department /  Specialty"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtSpecialty">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblAcount">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Account Status"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtAcount">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblRoleType">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Role Type"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JRadioButton" name="btnDoctor">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Doctor"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JRadioButton" name="btnREc">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Receptionist"/>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="jPanel2">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Permissions &amp; System Config"/>
+          </Border>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Group type="102" attributes="0">
+                          <Group type="103" groupAlignment="0" attributes="0">
+                              <Group type="102" attributes="0">
+                                  <Component id="lblPermission" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace min="-2" pref="108" max="-2" attributes="0"/>
+                                  <Component id="lblClinic" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                  <Component id="txtClinic" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace min="-2" pref="36" max="-2" attributes="0"/>
+                                  <Component id="lblSecurity" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace max="32767" attributes="0"/>
+                                  <Component id="txtSecurity" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <Group type="102" alignment="0" attributes="0">
+                                  <Component id="lblBilling" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace type="separate" max="-2" attributes="0"/>
+                                  <Component id="txtBilling" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <EmptySpace max="-2" attributes="0"/>
+                      </Group>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Group type="103" groupAlignment="1" attributes="0">
+                              <Component id="txtPermission" min="-2" max="-2" attributes="0"/>
+                              <Group type="102" attributes="0">
+                                  <Component id="lblRecords" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
+                                  <Component id="txtRecords" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <EmptySpace type="separate" max="-2" attributes="0"/>
+                          <Component id="lblMins" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace type="separate" max="-2" attributes="0"/>
+                          <Component id="txtMins" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                      </Group>
+                  </Group>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="lblPermission" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="txtPermission" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblClinic" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <Group type="102" alignment="0" attributes="0">
+                          <EmptySpace max="-2" attributes="0"/>
+                          <Group type="103" groupAlignment="3" attributes="0">
+                              <Component id="txtClinic" alignment="3" min="-2" max="-2" attributes="0"/>
+                              <Component id="lblSecurity" alignment="3" min="-2" max="-2" attributes="0"/>
+                              <Component id="txtSecurity" alignment="3" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                  </Group>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="txtRecords" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblRecords" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblMins" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtMins" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="lblBilling" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtBilling" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblPermission">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Permission:  Appointments"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtPermission">
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtRecords">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblRecords">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Permission:  Medical Records"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblBilling">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Permission:  Billing &amp; Queue"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtBilling">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblClinic">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Clinic Name &amp;  Hours"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtClinic">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblMins">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Slot Duration  (Mins)"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtMins">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblSecurity">
+          <Properties>
+            <Property name="text" type="java.lang.String" value=" Security Policy"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtSecurity">
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="jPanel3">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+            <TitledBorder title="Database"/>
+          </Border>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Group type="102" alignment="0" attributes="0">
+                          <Component id="lblLastBackup" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                          <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                              <Component id="txtBackup" pref="80" max="32767" attributes="0"/>
+                              <Component id="txtLastBackup" max="32767" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <Component id="lblBackup" alignment="0" min="-2" max="-2" attributes="0"/>
+                      <Group type="102" attributes="0">
+                          <Component id="lblDb" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace max="-2" attributes="0"/>
+                          <Component id="txtDb" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <EmptySpace min="-2" pref="27" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="lblDatefrom" alignment="0" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblDatato" alignment="0" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblReport" alignment="0" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Group type="102" attributes="0">
+                          <Component id="txtReport" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace type="separate" max="-2" attributes="0"/>
+                          <Component id="lblExport" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace max="-2" attributes="0"/>
+                          <Component id="txtExport" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <Component id="txtDateto" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtDatefrom" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace max="32767" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="lblDb" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtDb" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblReport" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtReport" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblExport" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtExport" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="lblBackup" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtBackup" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblDatefrom" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtDatefrom" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="lblLastBackup" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtLastBackup" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="lblDatato" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txtDateto" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="-2" pref="35" max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblDb">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="DB Connection  Status"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtDb">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblBackup">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Backup Path"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtBackup">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblLastBackup">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Last Backup  Time"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtLastBackup">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblReport">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Report Type"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtReport">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblDatefrom">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Date From"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtDatefrom">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblDatato">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Date To"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtDateto">
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblExport">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Export Format"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="txtExport">
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JButton" name="btnSave">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="save"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSaveActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnClear">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="clear"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnClearActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnBacktohome">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="back to home"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnBacktohomeActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>
